@@ -1,2 +1,2 @@
 
-![Schema](/schema.png)
+![Schema](./schema.png)
