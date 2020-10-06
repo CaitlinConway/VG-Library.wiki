@@ -1,2 +1,2 @@
 
-![Schema](https://imgur.com/jDVT1Yo)
+https://drawsql.app/app-academy-2/diagrams/vg-library#
