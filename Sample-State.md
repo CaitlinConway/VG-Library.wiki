@@ -2,30 +2,52 @@
 
 {
  - Entities: {
-      - users: {
+      - users: 
           ```
           1: {
              id: 1,
              email: "demo@demouser.com",
-             userName: "DemoUser",
-             watchListId: 3
+             hashPass: "password",
+             zipCode: 53703
              }
           ```
-      - portfolio: {
+      - games: 
           ```
           1: {
-              AAPL: {
-                shares: 3, 
-                currentPrice: 113.45
-              }
-              TSLA: {
-                shares: 5, 
-                currentPrice: 417.49
-              }
-              MSFT: {
-                shares: 2, 
-                currentPrice: 208.96
-              }
-         }
+              id: 1,
+              name: "Mario Party 2",
+              consoleID: 2
+             }
+          ```
+      - requests: 
+          1: {
+              id: 1,
+              gameId: 1,
+              userRequestId: 2,
+              userLibraryId: 1,
+              requestStatus: "pending"
+             }
+          ```
+      - reviews:
+          1: {
+              id: 1,
+              gameId: 1,
+              userId: 1,
+              rating: 5,
+              comments: "Love this game!"
+             }
+          ```
+      - library:
+          1: {
+              id: 1,
+              gameId: 1,
+              userId: 1
+             }
+          ```
+      - consoles:
+          1: {
+              id: 1,
+              name: "N64"
+             }
           ```
 }
