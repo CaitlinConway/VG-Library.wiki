@@ -1,3 +1,2 @@
-# Schema
 
-(https://imgur.com/jDVT1Yo)
+![Schema](https://imgur.com/jDVT1Yo)
