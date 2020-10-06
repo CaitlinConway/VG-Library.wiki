@@ -11,19 +11,33 @@
 ### Games
 - GET api/games
   - returns all games
-- POST api/games
-  - creates a review
-- PUT api/stocks/:stockId
-  - edits a review based on wildcard stockID
-- DELETE api/stocks/:stockId
-  - deletes a review based on wildcard stockID
+- GET api/games/:consoleID
+  - returns all games with wildcard consoleID
 
-### Watchlist
-- GET api/watchlist/:userID
-  - returns a watchlist based on wildcard userId
+### Library
+- GET api/library/:userID
+  - returns a library based on wildcard userId
 
-### Trades
-- GET api/trades
+### Console
+- GET api/consoles
+  - returns all consoles
+
+### Requests
+- GET api/requests
   - returns all trades
-- GET api/trades/:tradeId
-  - returns a trade based on wildcard tradeId
+- GET api/requests/:requestId
+  - returns a request based on wildcard requestId
+- POST api/requests
+  - creates a game request between user libraries
+- DELETE api/requests
+  - cancel a game request
+
+### Reviews
+- GET api/reviews/:gameId
+  - return all reviews for wildcard gameID
+- POST api/reviews/:gameID
+  - post a review for wildcard gameID
+- PUT api/reviews/:gameID
+  - Update a review for wildcard gameId
+- DELETE api/reviews/:gameID
+  - Delete a review for wildcard gameId
