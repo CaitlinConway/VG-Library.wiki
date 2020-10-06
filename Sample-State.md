@@ -20,6 +20,7 @@
              }
           ```
       - requests: 
+         ```
           1: {
               id: 1,
               gameId: 1,
@@ -29,6 +30,7 @@
              }
           ```
       - reviews:
+          ```
           1: {
               id: 1,
               gameId: 1,
@@ -38,6 +40,7 @@
              }
           ```
       - library:
+          ```
           1: {
               id: 1,
               gameId: 1,
@@ -45,6 +48,7 @@
              }
           ```
       - consoles:
+          ```
           1: {
               id: 1,
               name: "N64"
