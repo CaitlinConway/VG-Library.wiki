@@ -7,7 +7,6 @@
           1: {
              id: 1,
              email: "demo@demouser.com",
-             hashPass: "password",
              zipCode: 53703
              }
           ```
