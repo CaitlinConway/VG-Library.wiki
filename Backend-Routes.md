@@ -5,8 +5,12 @@
   - returns all users
 - Get api/users/:userId
   - returns user based on wildcard ID
-- Post api/users
+- POST api/users
   - Sign-up for an account
+- DELETE api/users/logout
+  - Logs out
+- POST api/users/login
+   - Logs in user
 
 ### Games
 - GET api/games
