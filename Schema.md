@@ -1,3 +1,3 @@
 # Schema
 
-![Schema](https://drawsql.app/app-academy-2/diagrams/vg-library/embed)
+![Schema](https://imgur.com/jDVT1Yo)
